@@ -1,0 +1,216 @@
+.leftpage{
+  width:60%;
+ 
+}
+.login{
+  display: flex;
+}
+.rightpage{
+  width:40%;
+  background:linear-gradient(45deg,#ff0fff,#ff6600,#ffcc00);
+  background-repeat:no-repeat;
+  background-size: cover;
+}
+.left .upper{
+  height: 20vh;
+  background-color: #1877F2;
+  padding:15px;
+  display: flex;
+}
+.left .lower{
+  height: 80vh;
+  background:linear-gradient(90deg,#1877F2,white,#1877F2);
+}
+.right{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  flex-direction: column;
+}
+.upper img{
+  height: 100px;
+  width: 60px;
+}
+.upper h4{
+  font-size: medium;
+  font-family:sans-serif;
+  text-indent: 1px;
+  letter-spacing: 2px;
+  margin-left: 10px;
+}
+.lower .hr{
+  display: flex;
+  text-align: center;
+  border-color: black;
+  width: 300px;
+}
+.lower{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0px;
+}
+.logo{
+  padding: 5px;;
+}
+.logo .google{
+  margin-right: 10px;
+}
+.logo .fb{
+  margin-right: 10px;
+  
+}
+
+.ip{
+  width:400px;
+  border-radius: 20px;
+  height: 30px;
+  margin-top: 10px;
+  border:none;
+  outline: none;
+}
+/* .lower .btn{
+  border-radius: 30px;
+  background-color: aqua;
+  margin-top: 10px;
+  width:200px;
+  height: 40px;
+  border: none;
+  cursor: pointer;
+ 
+
+} */
+.pwd{
+  position: relative;
+}
+.pslogo{
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+
+}
+
+.content h4{
+  word-spacing: 5px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: aliceblue;
+}
+.content h1{
+  margin-left: 70px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: aliceblue;
+}
+/* .btn-r{
+  width:170px;
+  border-radius: 20px;
+  background-color: white;
+  border: none;
+  height:40px;
+  cursor: pointer;
+} */
+.lower .login-text{
+  display: flex;
+  flex-direction: column;
+  line-height: 0px;
+  align-items: center;
+}
+.reglft{
+  background: url("src/assets/pngtree-steaming-white-coffee-mug-and-potted-plant-on-wooden-table-with-picture-image_16539227.jpg");
+}
+.row{
+  margin-top: 20px;
+  width:600px;
+  height: 50px;
+}
+.row input{
+  border: none;
+  border-bottom: 2px solid black;
+  outline: none;
+}
+.r1{
+  position: relative;
+}
+.r1 .i{
+  position: absolute;
+    bottom:10px;
+    right:270px;
+    height: 40px;
+}
+.r1 input{
+  padding-left: 60px;
+}
+.r2{
+  position: relative;
+}
+.r2 .i{
+  position: absolute;
+    bottom:10px;
+    right:270px;
+    height: 40px;
+}
+.r2 input{
+  padding-left: 60px;
+}
+
+.r3{
+  position: relative;
+}
+.r3 .i{
+  position: absolute;
+    bottom:20px;
+    right:270px;
+    height: 40px;
+}
+.r3 input{
+  padding-left: 60px;
+}
+
+.r4{
+  position: relative;
+}
+.r4 .i{
+  position: absolute;
+    bottom:20px;
+    right:270px;
+    height: 40px;
+}
+.r4 input{
+  padding-left: 60px;
+  height: 100%;
+}
+.r3 .eye{
+  position: absolute;
+  top:10px;
+  left:280px;
+}
+.r4 .eye{
+  position: absolute;
+  top:10px;
+  left:280px;
+}
+.btn-reg{
+ width: 350px;
+ height: 50px;
+  border-radius: 20px;
+  background: linear-gradient(90deg,#00008B,#1877F2,#87CEEB);
+  border:none;
+  color:white;
+  outline: none;
+  
+}
+.btn-reg-social{
+  height: 50px;
+  background: linear-gradient(90deg,#1877F2,#87CEEB,white);
+  border:none;
+  border-radius: 5px;
+  box-shadow: 5px 5px 10px #D3D3D3;
+  outline: none;
+}
+.last-reg{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.chk{
+  outline: none;
+}
